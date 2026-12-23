@@ -4,7 +4,7 @@
   "country": "KR",
   "sourceUrl": "https://charts.youtube.com/charts/TopSongs/kr/weekly",
   "playlistUrl": "https://www.youtube.com/playlist?list=PL4fGSI1pDJn6jXS_Tv_N9B8Z0HTRVJE0m",
-  "updatedAt": "2026-12-23T01:22:56.449170+00:00",
+  "updatedAt": "2026-12-23T07:49:01.158042+00:00",
   "count": 99,
   "tracks": [
     {
@@ -1175,7 +1175,7 @@
       "melonUrl": "https://www.melon.com/search/total/index.htm?q=%EC%82%AC%EB%9E%91%EC%9D%80%20%EB%B4%84%EB%B9%84%EC%B2%98%EB%9F%BC...%20%EC%9D%B4%EB%B3%84%EC%9D%80%20%EA%B2%A8%EC%9A%B8%EB%B9%84%EC%B2%98%EB%9F%BC%20LIM%20Hyunjung%2C%20Official",
       "genieUrl": "https://www.genie.co.kr/detail/songInfo?xgnm=115591939",
       "bugsUrl": "",
-      "appleUrl": "https://music.apple.com/us/album/%EC%82%AC%EB%9E%91%EC%9D%80-%EB%B4%84%EB%B9%84%EC%B2%98%EB%9F%BC-%EC%9D%B4%EB%B3%84%EC%9D%80-%EA%B2%A8%EC%9A%B8%EB%B9%84%EC%B2%98%EB%9F%BC/345400869?i=345400888&uo=4",
+      "appleUrl": "",
       "spotifyUrl": "",
       "vibeUrl": "",
       "deezerUrl": "",
@@ -2067,7 +2067,7 @@
     },
     {
       "rank": 99,
-      "title": "HADES - 'Zoom' Official MV",
+      "title": "HADES - \"Zoom\" Official MV",
       "artist": "하데스 HADES",
       "album": "",
       "views": "",
@@ -2075,7 +2075,7 @@
       "url": "https://www.youtube.com/watch?v=sfTul-e3Dd0",
       "ytMusicUrl": "https://music.youtube.com/watch?v=sfTul-e3Dd0",
       "image": "https://i.ytimg.com/vi/sfTul-e3Dd0/hqdefault.jpg",
-      "melonUrl": "https://www.melon.com/search/total/index.htm?q=HADES%20-%20%27Zoom%27%20Official%20MV%20%ED%95%98%EB%8D%B0%EC%8A%A4%20HADES",
+      "melonUrl": "https://www.melon.com/search/total/index.htm?q=HADES%20-%20%22Zoom%22%20Official%20MV%20%ED%95%98%EB%8D%B0%EC%8A%A4%20HADES",
       "genieUrl": "https://www.genie.co.kr/detail/songInfo?xgnm=115591939",
       "bugsUrl": "",
       "appleUrl": "",
