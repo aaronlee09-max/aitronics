@@ -4,8 +4,8 @@
   "country": "KR",
   "sourceUrl": "https://charts.youtube.com/charts/TopSongs/kr/weekly",
   "playlistUrl": "https://www.youtube.com/playlist?list=PL4fGSI1pDJn6jXS_Tv_N9B8Z0HTRVJE0m",
-  "updatedAt": "2026-12-31T16:09:28.824648+00:00",
-  "count": 99,
+  "updatedAt": "2026-12-31T21:59:16.772097+00:00",
+  "count": 98,
   "tracks": [
     {
       "rank": 1,
@@ -1154,7 +1154,7 @@
       "melonUrl": "https://www.melon.com/search/total/index.htm?q=Mise%20en%20sc%C3%A8ne%20EPIK%20HIGH",
       "genieUrl": "https://www.genie.co.kr/detail/songInfo?xgnm=89617967",
       "bugsUrl": "",
-      "appleUrl": "",
+      "appleUrl": "https://music.apple.com/us/album/mise-en-sc%C3%A8ne/6819570311?i=6819570313&uo=4",
       "spotifyUrl": "",
       "vibeUrl": "",
       "deezerUrl": "https://www.deezer.com/track/4356480212",
@@ -1206,27 +1206,6 @@
     },
     {
       "rank": 58,
-      "title": "Because It's Christmas (크리스마스니까)",
-      "artist": "성시경 SUNG SI KYUNG",
-      "album": "",
-      "views": "",
-      "videoId": "Mur4L2B2lwE",
-      "url": "https://www.youtube.com/watch?v=Mur4L2B2lwE",
-      "ytMusicUrl": "https://music.youtube.com/watch?v=Mur4L2B2lwE",
-      "image": "https://i.ytimg.com/vi/Mur4L2B2lwE/hqdefault.jpg",
-      "melonUrl": "https://www.melon.com/search/total/index.htm?q=Because%20It%27s%20Christmas%20%28%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EB%8B%88%EA%B9%8C%29%20%EC%84%B1%EC%8B%9C%EA%B2%BD%20SUNG%20SI%20KYUNG",
-      "genieUrl": "https://www.genie.co.kr/detail/songInfo?xgnm=89617967",
-      "bugsUrl": "",
-      "appleUrl": "",
-      "spotifyUrl": "",
-      "vibeUrl": "",
-      "deezerUrl": "",
-      "previousRank": 58,
-      "delta": 0,
-      "change": "same"
-    },
-    {
-      "rank": 59,
       "title": "STELLIVE - FANFARE! [Official MV]",
       "artist": "스텔라이브 STELLIVE OFFICIAL",
       "album": "",
@@ -1243,11 +1222,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 59,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 60,
+      "rank": 59,
       "title": "Kelly Clarkson - Underneath the Tree (Official Video)",
       "artist": "Kelly Clarkson",
       "album": "",
@@ -1264,11 +1243,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 60,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 61,
+      "rank": 60,
       "title": "Ariana Grande - Santa Tell Me (Official Video)",
       "artist": "Ariana Grande",
       "album": "",
@@ -1285,11 +1264,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 61,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 62,
+      "rank": 61,
       "title": "Kim Sung-kyu (Review Version) DS Break The Silence",
       "artist": "김성규 Kim Sung Kyu",
       "album": "",
@@ -1306,11 +1285,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 62,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 63,
+      "rank": 62,
       "title": "back number - クリスマスソング (full)",
       "artist": "back number",
       "album": "",
@@ -1327,11 +1306,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 63,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 64,
+      "rank": 63,
       "title": "GOT7 “Stop stop it(하지하지마)” M/V",
       "artist": "JYP Entertainment",
       "album": "",
@@ -1348,11 +1327,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 64,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 65,
+      "rank": 64,
       "title": "[MV] Kim Jinpyo(김진표) _ Romantic winter(로맨틱 겨울) (Feat. Kim Jin Ho(김진호) of SG Wannabe(SG워너비))",
       "artist": "1theK (원더케이)",
       "album": "",
@@ -1369,11 +1348,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 65,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 66,
+      "rank": 65,
       "title": "LIM YOUNG WOONG 'Please Be Happy' Official M/V",
       "artist": "임영웅",
       "album": "",
@@ -1390,11 +1369,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 66,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 67,
+      "rank": 66,
       "title": "aespa 에스파 'Jingle Bell Rock' Lyric Video",
       "artist": "aespa",
       "album": "",
@@ -1411,11 +1390,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 67,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 68,
+      "rank": 67,
       "title": "Hearts2Hearts 하츠투하츠 'ICONIC HEART' MV",
       "artist": "SMTOWN",
       "album": "",
@@ -1432,11 +1411,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 68,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 69,
+      "rank": 68,
       "title": "[신곡M/V]아샤트리,여전히-하얀 겨울(2027)    ASHATREE,YEOJOENHI-WHITE WINTER(2027)",
       "artist": "아샤트리 AshaTree",
       "album": "",
@@ -1453,11 +1432,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 69,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 70,
+      "rank": 69,
       "title": "Choi Yu Ree, Roy Kim - Let's Stay Well (Live from Choi Yu Ree Concert 2026 : Stay ENCORE)",
       "artist": "최유리 Choi Yu Ree",
       "album": "",
@@ -1474,11 +1453,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 70,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 71,
+      "rank": 70,
       "title": "CHAERYEONG “Lovesick” M/V",
       "artist": "JYP Entertainment",
       "album": "",
@@ -1495,11 +1474,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 71,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 72,
+      "rank": 71,
       "title": "TUIDE (튜이드) ‘SUN KISS’ Official MV",
       "artist": "HYBE LABELS",
       "album": "",
@@ -1516,11 +1495,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 72,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 73,
+      "rank": 72,
       "title": "Good night (Feat. ASH ISLAND)",
       "artist": "BE'O_OFFICIAL",
       "album": "",
@@ -1537,11 +1516,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 73,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 74,
+      "rank": 73,
       "title": "T-ara & Supernova(티아라 & 초신성) _ TTL (TIME TO LOVE) MV",
       "artist": "1theK (원더케이)",
       "album": "",
@@ -1558,11 +1537,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 74,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 75,
+      "rank": 74,
       "title": "Kenshi Yonezu - Harugatomori (When Spring Glows)",
       "artist": "Kenshi Yonezu  米津玄師",
       "album": "",
@@ -1579,11 +1558,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 75,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 76,
+      "rank": 75,
       "title": "TAEYEON 태연 'Unspecial' MV",
       "artist": "SMTOWN",
       "album": "",
@@ -1600,11 +1579,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 76,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 77,
+      "rank": 76,
       "title": "이승환 + 박정현  '천 일 동안'",
       "artist": "이승환 LEE SEUNG HWAN",
       "album": "",
@@ -1621,11 +1600,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 77,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 78,
+      "rank": 77,
       "title": "어른인 척 하는 중",
       "artist": "MEOMURU",
       "album": "",
@@ -1642,11 +1621,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 78,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 79,
+      "rank": 78,
       "title": "KiiiKiii 키키 'Pop Off Pop Off' MV",
       "artist": "STARSHIP",
       "album": "",
@@ -1663,11 +1642,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 79,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 80,
+      "rank": 79,
       "title": "A Beautiful Farewell",
       "artist": "존박 John Park",
       "album": "",
@@ -1684,11 +1663,11 @@
       "vibeUrl": "",
       "deezerUrl": "https://www.deezer.com/track/4460677152",
       "previousRank": 80,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 81,
+      "rank": 80,
       "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
       "artist": "HYBE LABELS",
       "album": "",
@@ -1705,11 +1684,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 81,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 82,
+      "rank": 81,
       "title": "OK OK OK (Feat. ZICO)",
       "artist": "Sik K",
       "album": "",
@@ -1726,11 +1705,11 @@
       "vibeUrl": "",
       "deezerUrl": "https://www.deezer.com/track/4466270422",
       "previousRank": 82,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 83,
+      "rank": 82,
       "title": "STELLIVE - Christmas just makes me happy 【Special Performance Video】",
       "artist": "스텔라이브 STELLIVE OFFICIAL",
       "album": "",
@@ -1747,11 +1726,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 83,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 84,
+      "rank": 83,
       "title": "Love TWO",
       "artist": "로이킴 Roy Kim",
       "album": "",
@@ -1768,11 +1747,11 @@
       "vibeUrl": "",
       "deezerUrl": "https://www.deezer.com/track/4460677082",
       "previousRank": 84,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 85,
+      "rank": 84,
       "title": "K/DA - FIRESTARTER ft. MIYEON and SOYEON of i-dle, Sophie Powers, Mimi Webb (Official Music Video)",
       "artist": "League of Legends",
       "album": "",
@@ -1789,11 +1768,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 85,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 86,
+      "rank": 85,
       "title": "She′s laughing",
       "artist": "Kim Hyung Joong",
       "album": "",
@@ -1810,11 +1789,11 @@
       "vibeUrl": "",
       "deezerUrl": "https://www.deezer.com/track/3704110272",
       "previousRank": 86,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 87,
+      "rank": 86,
       "title": "[놀면 뭐하니?] 존박X유영우의 애절함 가득한 무대, ＜준비 없는 이별＞🎵, MBC 261212 방송",
       "artist": "MBCentertainment",
       "album": "",
@@ -1831,11 +1810,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 87,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 88,
+      "rank": 87,
       "title": "ALLDAY PROJECT - ‘CRASH’ M/V",
       "artist": "THEBLACKLABEL",
       "album": "",
@@ -1852,11 +1831,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 88,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 89,
+      "rank": 88,
       "title": "Nostalgia",
       "artist": "BIG Naughty (서동현)",
       "album": "",
@@ -1873,11 +1852,11 @@
       "vibeUrl": "",
       "deezerUrl": "https://www.deezer.com/track/4246467631",
       "previousRank": 89,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 90,
+      "rank": 89,
       "title": "인연 (인연)",
       "artist": "LEE SEUNGCHUL",
       "album": "",
@@ -1894,11 +1873,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 90,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 91,
+      "rank": 90,
       "title": "TWS (투어스) '첫 만남은 계획대로 되지 않아' Official MV",
       "artist": "HYBE LABELS",
       "album": "",
@@ -1915,11 +1894,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 91,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 92,
+      "rank": 91,
       "title": "[MV] slowly(슬로울리) _ A Beautiful Farewell(아름다운 이별)",
       "artist": "1theK (원더케이)",
       "album": "",
@@ -1936,11 +1915,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 92,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 93,
+      "rank": 92,
       "title": "Michael Bublé - It's Beginning to Look a Lot Like Christmas (Official Music Video)",
       "artist": "Michael Bublé",
       "album": "",
@@ -1957,11 +1936,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 93,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 94,
+      "rank": 93,
       "title": "Do you know (2026 Version)",
       "artist": "SOMEDAY(썸데이)",
       "album": "",
@@ -1978,11 +1957,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 94,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 95,
+      "rank": 94,
       "title": "DEAN - XOXO (feat. Tabber, Rad Museum)",
       "artist": "DEANTRBL",
       "album": "",
@@ -1999,11 +1978,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 95,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 96,
+      "rank": 95,
       "title": "[MV] Roy Kim(로이킴) _ Whenever, Wherever(그대가 있는 곳, 언제 어디든) (MY DEMON(마이데몬) OST Pt. 2)",
       "artist": "1theK (원더케이)",
       "album": "",
@@ -2020,11 +1999,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 96,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 97,
+      "rank": 96,
       "title": "순순희 (기태) gitae, 백예슬 Baek Yeseul - 흰눈 White Snow(2027) Official M/V",
       "artist": "GENIE MUSIC",
       "album": "",
@@ -2041,11 +2020,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 97,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 98,
+      "rank": 97,
       "title": "[100일의 거짓말 (100 Days of Deception) OST Part 2] 이소라 (Lee So Ra) -  널 (You) MV",
       "artist": "STONE MUSIC",
       "album": "",
@@ -2062,11 +2041,11 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 98,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     },
     {
-      "rank": 99,
+      "rank": 98,
       "title": "NMIXX(엔믹스) “긴 소원 (Birthday Wish)” M/V",
       "artist": "JYP Entertainment",
       "album": "",
@@ -2083,8 +2062,8 @@
       "vibeUrl": "",
       "deezerUrl": "",
       "previousRank": 99,
-      "delta": 0,
-      "change": "same"
+      "delta": 1,
+      "change": "up"
     }
   ]
 }
